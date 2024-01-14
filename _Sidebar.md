@@ -1,4 +1,4 @@
-**Base_User**
+**Mail_sender**
 
 * [Home](https://github.com/mdshahadothosen2001/Mail_Sender/wiki)
 
