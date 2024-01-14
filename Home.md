@@ -31,7 +31,7 @@ Make API which allows you to send emails effortlessly without the need for an em
 
 #### Example Request (Using Json):
 ```bash
-  pythonanywhere.com/send/mail/
+  https://pmshosen.pythonanywhere.com/send/mail/
 ```
 
 ```bash
@@ -65,9 +65,9 @@ Mail_Sender is a Django Rest Framework project designed to simplify the process 
 
 ## 5. How to Access Mail_Sender
 
-### API Endpoint: `pythonanywhere.com/send/mail/`
+### API Endpoint: `pmshosen.pythonanywhere.com/send/mail/`
 
-To send emails programmatically, use the API endpoint: `pythonanywhere.com/send/mail/`. Make sure to include the required parameters ( `email`, `subject`, and `body`) in your POST request.
+To send emails programmatically, use the API endpoint: `pmshosen.pythonanywhere.com/send/mail/`. Make sure to include the required parameters ( `email`, `subject`, and `body`) in your POST request.
 
 ### UI Access: Live at `yourmailsender.vercel.app`
 
