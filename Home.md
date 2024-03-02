@@ -31,7 +31,7 @@ Make API which allows you to send emails effortlessly without the need for an em
 
 #### Example Request (Using Json):
 ```bash
-  https://pmshosen.pythonanywhere.com/send/mail/
+  https://localhost:8093/send/mail/
 ```
 
 ```bash
