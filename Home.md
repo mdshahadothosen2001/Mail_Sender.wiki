@@ -77,7 +77,7 @@ For those who prefer a graphical user interface, Mail_Sender is also accessible 
 
 ---
 
-Thank you <br/>
+By <br/>
 Md. Shahadot Hosen
 ---
 ---
